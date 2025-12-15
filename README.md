@@ -1,0 +1,2 @@
+# Visualization-of-Aviation-Accident-Patterns-and-Fatalities-using-Power-BI
+This mini project uses Power BI to analyze global aviation accident data, highlighting trends in accident frequency and fatalities over time. Public datasets were cleaned, modeled, and visualized through interactive dashboards, revealing a peak in accidents during the mid-20th century and a decline due to improved safety measures.
